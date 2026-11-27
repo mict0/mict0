@@ -1,0 +1,18 @@
+{
+  "username": "mict0",
+  "name": "Milos Tomic",
+  "role": "Director of Data Integrations at Element451",
+  "location": "Serbia",
+  "headline": [
+    "Moving ",
+    "student data",
+    " forward"
+  ],
+  "exclude_languages": [
+    "HTML",
+    "CSS",
+    "Dockerfile",
+    "Makefile",
+    "Shell"
+  ]
+}
