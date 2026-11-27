@@ -25,16 +25,6 @@ Every campus runs on a dozen systems that don't talk to each other. **I make the
   <img src="assets/generated/stats-light.svg" width="100%" alt="Commits, pull requests, reviews and top languages this year" />
 </picture>
 
-### Recently active
-
-<!--RECENT:START-->
-- [**mict0**](https://github.com/mict0/mict0) <sub>Python</sub>
-- [**cfnc-integration-generator**](https://github.com/mict0/cfnc-integration-generator) · Template for creating CFNC integrations <sub>Python</sub>
-- [**minimal_dagster_project**](https://github.com/mict0/minimal_dagster_project) · Starting point for dagster projects <sub>Python</sub>
-- [**Rearden-Media-Ltd**](https://github.com/mict0/Rearden-Media-Ltd) · projects that include reporting and python automatizations <sub>Python</sub>
-- [**csv-to-fixedwidth**](https://github.com/mict0/csv-to-fixedwidth) · Convert csv to fixed-width file using config <sub>Python</sub>
-<!--RECENT:END-->
-
 <br/>
 
 <p align="center">
